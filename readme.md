@@ -152,6 +152,8 @@ Really disappointed with the customer support experience today. I’ve been wait
 }
 ```
 
+![alt text](<ui2.png>)
+
 ---
 
 ## 🎯 Use Cases
@@ -184,6 +186,8 @@ The interface is inspired by:
 * Cyberpunk terminal aesthetics
 * Minimal AI dashboards
 * Futuristic conversational systems
+
+![alt text](<ui1.png>)
 
 ---
 
