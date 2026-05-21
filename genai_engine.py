@@ -1,9 +1,6 @@
 """
-llm_client.py
 ─────────────────────────────────────────────────────────────────────────────
 Skeleton for a Gemini-first / OpenRouter-fallback LLM client.
-
-Pattern lifted from a racing-sim debrief app and generalised for any project.
 
 Usage
 ─────
@@ -49,6 +46,7 @@ OPENROUTER_MODELS = [
     "mistralai/mistral-small-3.1-24b-instruct:free",
     "deepseek/deepseek-r1:free",
 ]
+
 
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
@@ -245,7 +243,7 @@ def call_llm(
 
 
 # ─────────────────────────────────────────────────────────────────────────────
-# QUICK SMOKE TEST  (python llm_client.py)
+# QUICK SMOKE TEST  
 # ─────────────────────────────────────────────────────────────────────────────
 
 if __name__ == "__main__":
