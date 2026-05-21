@@ -44,7 +44,8 @@ GEMINI_MODELS = [
 OPENROUTER_MODELS = [
     "meta-llama/llama-3.3-70b-instruct:free",
     "mistralai/mistral-small-3.1-24b-instruct:free",
-    "deepseek/deepseek-r1:free",
+    "deepseek/deepseek-v4-flash:free"
+
 ]
 
 
