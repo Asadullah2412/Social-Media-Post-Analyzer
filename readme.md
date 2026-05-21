@@ -1,4 +1,4 @@
-# 🚀 Social Media Post Analyzer
+# Social Media Post Analyzer
 
 [App Link](https://chiral-pulse.streamlit.app/)
 
